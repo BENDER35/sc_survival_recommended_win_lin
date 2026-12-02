@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+34d8de6d0c192361191795937590a13112385b2b2e50756290d936ded19a8dce  sc_survival_recommended_win_lin_v1.0.0.zip
+c32f4bc8c9057773c6430eec0c70265c874f83c95bb7c7dc5019bb788f72685f  install_survival_recommended.ps1
